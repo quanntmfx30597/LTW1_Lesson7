@@ -1,0 +1,43 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table,
+th,
+td {
+  border: 1px solid black;
+  text-align: center;
+}
+
+img {
+  width: 200px;
+  height: auto;
+}
+th {
+  background-color: rgba(13, 13, 230, 0.681);
+  color: white;
+}
+
+.section {
+  font-weight: bold;
+  background-color: lightblue;
+  color: black;
+}
+tbody tr:nth-child(even) td:not(.time-slot) {
+  background-color: #c9d9ed;
+}
+
+tbody tr:nth-child(odd) td:not(.time-slot) {
+  background-color: #ffffff;
+}
+
+.time-slot {
+  font-weight: bold;
+  background-color: rgba(13, 13, 230, 0.681);
+  color: white;
+}
+
+th {
+  padding: 10px;
+}
